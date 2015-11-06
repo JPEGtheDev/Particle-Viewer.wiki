@@ -14,4 +14,4 @@ I currently have SDL2 set up at C:\SDL2\ with the following directories undernea
 * lib
 
 
-I also have GLM_ROOT_DIR set up at C:\GLM with just the glm directory underneath it (this is a header library only)
+I also have GLM_ROOT_DIR set up at C:\GLM with just the glm directory underneath it which contains... https://github.com/g-truc/glm/tree/master/glm
